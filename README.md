@@ -16,27 +16,25 @@ Processes Amazon product data using Hadoop ecosystem tools.
 ## 📊 Dataset
 - Source: Amazon Sales Dataset (Kaggle)
 - Records: 1,465 products
-- Categories: Electronics, Computers, Home&Kitchen, etc.
+- Categories: Electronics, Computers, Home&Kitchen
 
 ## 🏗 Architecture
-Raw Data (CSV)
-↓
-HDFS (Data Lake)
-↓
-Hive (Data Warehouse)
-↓
-Spark (Analytics + ML)
-↓
-MapReduce (Batch Processing)
-↓
-Processed Output (Parquet)## 📂 Project Structure
+```
+Raw Data → HDFS → Hive → Spark → MapReduce → Parquet Output
+```
+
+## 📂 Project Structure
+```
 RetailSphere/
-├── data/raw/          → Source CSV files
-├── hdfs/              → HDFS setup scripts
-├── hive/              → HiveQL table scripts
-├── mapreduce/         → Mapper and Reducer
-├── spark/             → PySpark analytics scripts
-└── run_pipeline.sh    → Full pipeline runner## 🚀 How to Run
+├── data/raw/            → Source CSV files
+├── hdfs/                → HDFS setup scripts
+├── hive/                → HiveQL table scripts
+├── mapreduce/           → Mapper and Reducer
+├── spark/               → PySpark analytics scripts
+└── run_pipeline.sh      → Full pipeline runner
+```
+
+## 🚀 How to Run
 ```bash
 bash run_pipeline.sh
 ```
@@ -45,10 +43,11 @@ bash run_pipeline.sh
 - Top categories by product count
 - Most discounted products
 - Average price by category
-- Best rated products (rating_count > 1000)
+- Best rated products
 - Product rankings using Window Functions
 - Category recommendations using FPGrowth
 
 ## 👩‍💻 Author
 Nazee | Aspiring Data Engineer
+
 LinkedIn: https://www.linkedin.com/in/a-nazeeha
